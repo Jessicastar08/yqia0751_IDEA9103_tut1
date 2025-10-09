@@ -7,7 +7,7 @@ I was inspired by the abstract musical sequences in Disney’s Fantasia 1940. I 
 - Reference Screenshots
 
 ![Disney Fantasia 1](readmeImages/fantasia1.jpg)
-![Disney Fantasia 2](readmeImages/fantasia1.jpgfantasia2.jpg)
+![Disney Fantasia 2](readmeImages/fantasia2.jpg)
 ![Disney Fantasia 3](readmeImages/fantasia3.png)
 
 ### Part 2: Coding Technique Exploration
